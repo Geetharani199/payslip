@@ -1,0 +1,332 @@
+/* Basic reset */
+* {
+  box-sizing: border-box;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: lab(72.43% 35.91 6.64);
+  color: hsl(0, 5%, 26%);
+}
+
+/* ---------- Login Page ---------- */
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-image: url(pinkk.webp);
+  background-repeat: round;
+}
+
+.login-container {
+  width: 900px;
+  background: wheat;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px #e452520f;
+  display: flex;
+  overflow: hidden;
+}
+
+.login-left {
+  flex: 0 0 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #fff, #fff);
+}
+
+.login-left .login-image {
+  width: 88%;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.login-right {
+  flex: 1;
+  padding: 32px;
+}
+
+.login-right h1 {
+  margin: 0 0 18px;
+}
+
+.login-right input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid wheat;
+}
+
+.login-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.hint {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+/* Buttons */
+.btn-yellow {
+  background: #f3c623;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-gray {
+  background: #4b5563;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ---------- Layout ---------- */
+.sidebar {
+  width: 220px;
+  background: #28343b;
+  color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar .logo {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-btn {
+  background: transparent;
+  border: none;
+  color: #e6eef2;
+  padding: 10px;
+  text-align: left;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nav-btn.active,
+.nav-btn:hover {
+  background: #1f2a2f;
+}
+
+/* Main area */
+.main-area {
+  margin-left: 220px;
+  padding: 22px;
+  min-height: 100vh;
+  background-color: lightgoldenrodyellow;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+#searchInput {
+  padding: 10px 12px;
+  width: 320px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ee;
+}
+
+/* Cards */
+.cards-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stat-card {
+  flex: 1;
+  background: #f8cc14;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, .04);
+}
+
+.stat-title {
+  color: #475569;
+  font-size: 13px
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/* Overview bottom */
+.overview-bottom {
+  display: flex;
+  gap: 12px;
+}
+
+.calendar-box,
+.events-box {
+  flex: 1;
+  background: lightyellow;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, .04);
+}
+
+.meetings-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px 0;
+}
+
+.meetings-list li {
+  background: #fff7ed;
+  padding: 8px 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+/* Forms & table */
+.employee-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+  background: transparent;
+}
+
+.employee-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid hsl(218, 58%, 26%);
+}
+
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.table-wrap {
+  background: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, .04);
+  margin-top: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid lab(63.81% -3.5 7.6);
+  background-color: #feeba8;
+}
+
+.actions-btn {
+  display: flex;
+  gap: 8px;
+}
+
+/* Section and hidden helper */
+.section {
+  margin-bottom: 20px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Payslip card */
+.payslip-card {
+  padding: 14px;
+  background: #fff9e6;
+  border-radius: 10px;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 12, 15, 0.45);
+  z-index: 2000;
+}
+
+.modal-content {
+  width: 820px;
+  max-width: 95%;
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, .3);
+}
+
+.modal-close {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+/* Responsive */
+@media (max-width:900px) {
+  .employee-form {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .main-area {
+    margin-left: 0;
+    padding: 12px;
+  }
+}

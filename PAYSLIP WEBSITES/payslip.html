@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payslip</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<div class="sidebar">
+    <h2>Menu</h2>
+    <ul>
+        <li onclick="navigate('dashboard.html')">Overview</li>
+        <li onclick="navigate('payroll.html')">Payroll</li>
+        <li onclick="navigate('payslip.html')">Payslip</li>
+    </ul>
+</div>
+<div class="main-content">
+    <h2>Payslip Details</h2>
+    <div class="payslip-card">
+        <p>Employee Name: Deepika</p>
+        <p>Employee ID: 103</p>
+        <p>Role: Team Lead</p>
+        <p>Date: 05/04/2025</p>
+        <p>Month: April</p>
+        <table border="1">
+            <tr>
+                <th>Employee ID</th>
+                <th>Employee Name</th>
+                <th>Basic Salary</th>
+                <th>Total Salary</th>
+                <th>Additions</th>
+                <th>Deductions</th>
+            </tr>
+            <tr>
+                <td>0101</td>
+                <td>Deepika</td>
+                <td>14500</td>
+                <td>14500</td>
+                <td>1000</td>
+                <td>500</td>
+            </tr>
+        </table>
+        <h3>Total Earnings: ₹ 15000</h3>
+    </div>
+</div>
+</body>
+</html>
